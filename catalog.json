@@ -26,13 +26,27 @@
     "coverImage": "https://raw.githubusercontent.com/Sepehr-Nikiyan/abzaremaan-catalogue-data/main/assets/uploads/a7dfcabe-be15-475e-b582-342ee2a3f247.jpg",
     "aboutImage": "",
     "location": "",
-    "locationUrl": ""
+    "locationUrl": "",
+    "instagram": "",
+    "telegram": ""
   },
   "settings": {
     "heroEnabled": true,
     "autoplay": true,
     "interval": 6000,
-    "maxCompare": 5
+    "maxCompare": 5,
+    "homeSectionOrder": [
+      "cover",
+      "hero",
+      "categories",
+      "slider:home-featured",
+      "finder",
+      "slider:home-bestsellers",
+      "why",
+      "slider:home-newest",
+      "faq",
+      "recent"
+    ]
   },
   "banners": [
     {
@@ -2339,6 +2353,18 @@
       "type": "newest",
       "products": [],
       "color": "#f48120",
+      "timerEnabled": false,
+      "endDate": "",
+      "interval": 6,
+      "autoplay": false
+    },
+    {
+      "id": "home-featured",
+      "title": "محصولات منتخب",
+      "text": "محصولات منتخب",
+      "enabled": true,
+      "type": "manual",
+      "products": [],
       "timerEnabled": false,
       "endDate": "",
       "interval": 6,
