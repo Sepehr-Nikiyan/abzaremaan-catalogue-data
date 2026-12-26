@@ -143,7 +143,7 @@
       "shape": "",
       "steps": [],
       "warn": [],
-      "image": ""
+      "image": "https://raw.githubusercontent.com/Sepehr-Nikiyan/abzaremaan-catalogue-data/main/assets/uploads/5b0b8571-e823-4301-880c-a9b49d5611c8.webp"
     },
     {
       "id": "cat-af4b1b5031",
@@ -154,7 +154,7 @@
       "shape": "",
       "steps": [],
       "warn": [],
-      "image": ""
+      "image": "https://raw.githubusercontent.com/Sepehr-Nikiyan/abzaremaan-catalogue-data/main/assets/uploads/97ae66ee-b438-44e8-ae32-d4110ce3520d.webp"
     },
     {
       "id": "cat-9243bb1f83",
@@ -165,7 +165,7 @@
       "shape": "",
       "steps": [],
       "warn": [],
-      "image": ""
+      "image": "https://raw.githubusercontent.com/Sepehr-Nikiyan/abzaremaan-catalogue-data/main/assets/uploads/9592c66e-75ae-4579-b542-67d86273b685.webp"
     },
     {
       "id": "cat-7c0a088026",
@@ -176,18 +176,7 @@
       "shape": "",
       "steps": [],
       "warn": [],
-      "image": ""
-    },
-    {
-      "id": "cat-e2fad91872",
-      "name": "دوقلو و اپوکسی",
-      "en": "",
-      "desc": "",
-      "icon": "",
-      "shape": "",
-      "steps": [],
-      "warn": [],
-      "image": ""
+      "image": "https://raw.githubusercontent.com/Sepehr-Nikiyan/abzaremaan-catalogue-data/main/assets/uploads/8c115abc-7048-4fff-84ff-b13d546a2fe7.webp"
     },
     {
       "id": "cat-aa676707c4",
@@ -198,7 +187,7 @@
       "shape": "",
       "steps": [],
       "warn": [],
-      "image": ""
+      "image": "https://raw.githubusercontent.com/Sepehr-Nikiyan/abzaremaan-catalogue-data/main/assets/uploads/68408020-01f8-4ff1-9e85-f95a47d537be.webp"
     },
     {
       "id": "cat-067a2bf9d6",
@@ -209,7 +198,7 @@
       "shape": "",
       "steps": [],
       "warn": [],
-      "image": ""
+      "image": "https://raw.githubusercontent.com/Sepehr-Nikiyan/abzaremaan-catalogue-data/main/assets/uploads/c7f4a325-9381-4fb6-a610-5392c2fc1aea.webp"
     },
     {
       "id": "cat-4f2f1e8acc",
@@ -231,7 +220,18 @@
       "shape": "",
       "steps": [],
       "warn": [],
-      "image": ""
+      "image": "https://raw.githubusercontent.com/Sepehr-Nikiyan/abzaremaan-catalogue-data/main/assets/uploads/8a307f2f-3421-4b8f-9d92-28fae5fab80f.webp"
+    },
+    {
+      "id": "cat-c04c1ec31b",
+      "name": "دوقلو و اپوکسی",
+      "en": "",
+      "icon": "bolt",
+      "shape": "bottle",
+      "image": "https://raw.githubusercontent.com/Sepehr-Nikiyan/abzaremaan-catalogue-data/main/assets/uploads/02e5eb8c-ee4e-4793-a7e8-a4003e155388.webp",
+      "desc": "",
+      "steps": [],
+      "warn": []
     }
   ],
   "specLabels": [
@@ -646,10 +646,19 @@
       "specs": {
         "setTime": "2 تا 10 دقیقه (طبق مشخصات فروش محصول)",
         "fullCure": "3 تا 24 ساعت (طبق مشخصات فروش محصول)",
-        "pack": "تیوپی؛ نمونه 14 گرمی/14 میلی‌لیتری در منبع فروش ثبت شده"
+        "pack": "تیوپی؛ نمونه 14 گرمی/14 میلی‌لیتری در منبع فروش ثبت شده",
+        "base": "",
+        "color": "",
+        "viscosity": "",
+        "strength": "",
+        "gap": "",
+        "temp": "",
+        "water": "",
+        "flex": "",
+        "shelf": ""
       },
       "id": "p-2c81a1142a0c",
-      "cat": "cat-e2fad91872",
+      "cat": "cat-9243bb1f83",
       "name": "چسب فولاد هل (دو جزئی)",
       "en": "Hel Steel Adhesive",
       "short": "چسب دوجزئی برای تعمیر و اتصال قطعات فلزی و برخی سطوح سخت.",
@@ -907,14 +916,14 @@
       "color": "#f48120",
       "featured": false,
       "tags": [
-        "need-62137b8142",
         "need-192879bb1b",
-        "need-827344f60e"
+        "need-827344f60e",
+        "need-62137b8142"
       ],
       "materials": [
-        "مصالح ساختمانی",
         "چوب",
-        "فلز"
+        "فلز",
+        "مصالح ساختمانی"
       ],
       "features": [
         "منبسط‌شونده",
@@ -926,7 +935,17 @@
       ],
       "specs": {
         "base": "پلی‌یورتان (طبق نام محصول)",
-        "pack": "قوطی اسپری 600 میلی‌لیتر"
+        "pack": "قوطی اسپری 600 میلی‌لیتر",
+        "color": "",
+        "viscosity": "",
+        "setTime": "",
+        "fullCure": "",
+        "strength": "",
+        "gap": "",
+        "temp": "",
+        "water": "",
+        "flex": "",
+        "shelf": ""
       },
       "id": "p-e309d6f6aff1",
       "cat": "cat-9243bb1f83",
@@ -1075,10 +1094,20 @@
       ],
       "specs": {
         "base": "دوجزئی؛ پایه شیمیایی دقیق در منبع مشخص نشده",
-        "pack": "نمونه 1 کیلوگرمی در منبع فروش؛ فهرست شما وزن را تعیین نکرده"
+        "pack": "نمونه 1 کیلوگرمی در منبع فروش؛ فهرست شما وزن را تعیین نکرده",
+        "color": "",
+        "viscosity": "",
+        "setTime": "",
+        "fullCure": "",
+        "strength": "",
+        "gap": "",
+        "temp": "",
+        "water": "",
+        "flex": "",
+        "shelf": ""
       },
       "id": "p-f6b6eab5c9be",
-      "cat": "cat-e2fad91872",
+      "cat": "cat-9243bb1f83",
       "name": "چسب سنگ میکا",
       "en": "Mika Stone Adhesive",
       "short": "چسب دوجزئی برای اتصال قطعات سنگی در ساختمان و نماکاری.",
@@ -1289,8 +1318,8 @@
         "need-62137b8142"
       ],
       "materials": [
-        "سنگ",
         "فلز",
+        "سنگ",
         "مصالح ساختمانی"
       ],
       "features": [
@@ -1304,10 +1333,20 @@
       ],
       "specs": {
         "base": "رزین پلی‌استر دوجزئی + هاردنر بنزوئیل",
-        "pack": "بسته‌بندی 10 کیلوگرمی طبق فهرست موجودی"
+        "pack": "بسته‌بندی 10 کیلوگرمی طبق فهرست موجودی",
+        "color": "",
+        "viscosity": "",
+        "setTime": "",
+        "fullCure": "",
+        "strength": "",
+        "gap": "",
+        "temp": "",
+        "water": "",
+        "flex": "",
+        "shelf": ""
       },
       "id": "p-cd1406d023dc",
-      "cat": "cat-e2fad91872",
+      "cat": "cat-9243bb1f83",
       "name": "چسب سنگ راگا 10 کیلوگرمی",
       "en": "Raga Polyester Stone Adhesive",
       "short": "چسب سنگ دوجزئی برای اتصال قطعات سنگی و کاربردهای سنگ‌کاری.",
