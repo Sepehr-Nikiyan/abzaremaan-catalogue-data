@@ -23,7 +23,7 @@
     ],
     "bale": "YOUR_BALE_ID",
     "rubika": "YOUR_RUBIKA_ID",
-    "coverImage": "",
+    "coverImage": "https://raw.githubusercontent.com/Sepehr-Nikiyan/abzaremaan-catalogue-data/main/assets/uploads/a7dfcabe-be15-475e-b582-342ee2a3f247.jpg",
     "aboutImage": "",
     "location": "",
     "locationUrl": ""
@@ -45,7 +45,8 @@
       "cta": "مشاهده اپوکسی‌ها",
       "link": "#/products?cat=epoxy",
       "product": "",
-      "endDate": "2030-12-29"
+      "endDate": "2030-12-29",
+      "imageEnabled": true
     },
     {
       "id": "b2",
@@ -325,7 +326,7 @@
       "en": "Nitrotrack Mirror Adhesive",
       "short": "چسب مخصوص نصب آینه در کارهای ساختمانی و دکوراسیون.",
       "desc": "چسب آینه نیتروترک برای نصب آینه عرضه می‌شود. نوع پایه، سازگاری با لایه پشت آینه، زمان گیرایی و شرایط اجرای دقیق از منبع فنی قابل اتکا تأیید نشد؛ پیش از مصرف، دستور روی بسته‌بندی بررسی شود.",
-      "badge": "نصب آینه",
+      "badge": "",
       "images": [
         "https://raw.githubusercontent.com/Sepehr-Nikiyan/abzaremaan-catalogue-data/main/assets/uploads/3df9cd74-5f24-41bf-80b4-39896b259262.jpg"
       ],
@@ -350,7 +351,18 @@
         "نگهداری فلز"
       ],
       "specs": {
-        "pack": "حجم در فهرست موجودی اعلام نشده"
+        "pack": "حجم در فهرست موجودی اعلام نشده",
+        "base": "",
+        "color": "",
+        "viscosity": "",
+        "setTime": "",
+        "fullCure": "",
+        "strength": "",
+        "gap": "",
+        "temp": "",
+        "water": "",
+        "flex": "",
+        "shelf": ""
       },
       "id": "p-347e511a7105",
       "cat": "cat-85c2093f48",
@@ -358,7 +370,7 @@
       "en": "321 WD-40 Lubricant Spray",
       "short": "اسپری روان‌کننده و نگهدارنده قطعات و اتصالات فلزی.",
       "desc": "این قلم در فهرست با نام WD-40 برند 321 ثبت شده است. کاربرد کلی آن در گروه اسپری‌های روان‌کننده و زنگ‌زدا قرار می‌گیرد؛ ترکیب، حجم، محدوده دمایی و مشخصات عملکردی نسخه 321 از منبع سازنده تأیید نشد.",
-      "badge": "روان‌کننده",
+      "badge": "",
       "images": [
         "https://raw.githubusercontent.com/Sepehr-Nikiyan/abzaremaan-catalogue-data/main/assets/uploads/5fce9188-25b6-41bc-8b52-db393f6f090c.jpg",
         "https://raw.githubusercontent.com/Sepehr-Nikiyan/abzaremaan-catalogue-data/main/assets/uploads/33b19f84-0d19-4750-b406-49891f20e9b4.jpg"
@@ -388,7 +400,17 @@
       ],
       "specs": {
         "base": "چسب 123 دوجزئی؛ ترکیب دقیق اعلام نشده",
-        "pack": "اسپری فعال‌کننده 400 میلی‌لیتر + چسب مایع 100 میلی‌لیتر (طبق فهرست موجودی)"
+        "pack": "اسپری فعال‌کننده 400 میلی‌لیتر + چسب مایع 100 میلی‌لیتر (طبق فهرست موجودی)",
+        "color": "",
+        "viscosity": "",
+        "setTime": "",
+        "fullCure": "",
+        "strength": "",
+        "gap": "",
+        "temp": "",
+        "water": "",
+        "flex": "",
+        "shelf": ""
       },
       "id": "p-ee3d83c3aa8e",
       "cat": "cat-af4b1b5031",
@@ -396,7 +418,7 @@
       "en": "Nitrotrack 123 Adhesive",
       "short": "چسب فوری دوجزئی با جزء چسب مایع و فعال‌کننده اسپری.",
       "desc": "این محصول در فهرست به‌صورت مدل آبی همراه با اسپری 400 میلی‌لیتری و چسب 100 میلی‌لیتری آمده است. چسب‌های 123 معمولاً از جزء چسب سریع‌گیر و فعال‌کننده استفاده می‌کنند؛ فرمول دقیق، زمان گیرش و سطوح مجاز این مدل از دیتاشیت نیتروترک تأیید نشد.",
-      "badge": "چسب ۱۲۳",
+      "badge": "",
       "images": [
         "https://raw.githubusercontent.com/Sepehr-Nikiyan/abzaremaan-catalogue-data/main/assets/uploads/d1aadd42-8f32-4b7b-b408-0d7a2f5ebbed.jpg"
       ],
@@ -424,7 +446,18 @@
         "تعمیرات"
       ],
       "specs": {
-        "pack": "400 و 500 میلی‌لیتر (طبق فهرست موجودی؛ نوع دقیق بسته‌بندی باید با کالا تطبیق داده شود)"
+        "pack": "400 و 500 میلی‌لیتر (طبق فهرست موجودی؛ نوع دقیق بسته‌بندی باید با کالا تطبیق داده شود)",
+        "base": "",
+        "color": "",
+        "viscosity": "",
+        "setTime": "",
+        "fullCure": "",
+        "strength": "",
+        "gap": "",
+        "temp": "",
+        "water": "",
+        "flex": "",
+        "shelf": ""
       },
       "id": "p-7cc32270a8b5",
       "cat": "cat-af4b1b5031",
@@ -432,7 +465,7 @@
       "en": "Atlas 123 Adhesive",
       "short": "چسب فوری 123 در بسته‌بندی‌های ثبت‌شده 400 و 500 میلی‌لیتری.",
       "desc": "این محصول در فهرست با نام چسب 123 اطلس و دو حجم 400 و 500 میلی‌لیتر ثبت شده است. نوع جزء مایع و فعال‌کننده، میزان چسب، زمان گیرش و کاربردهای مجاز مدل اطلس از دیتاشیت رسمی قابل دسترس تأیید نشد.",
-      "badge": "چسب ۱۲۳",
+      "badge": "",
       "images": [
         "https://raw.githubusercontent.com/Sepehr-Nikiyan/abzaremaan-catalogue-data/main/assets/uploads/97951216-6b84-4183-8ec3-0b337bef1ca5.jpg"
       ],
@@ -469,7 +502,7 @@
       "en": "Nitrotrack Aquarium Silicone Sealant",
       "short": "درزگیر سیلیکونی برای آب‌بندی و اتصال سطوح سازگار.",
       "desc": "عنوان محصول نشان‌دهنده درزگیر سیلیکونی آکواریومی و فرم پمادی است. مشخصات اختصاصی نیتروترک از نظر اسیدی یا خنثی بودن، رنگ‌ها، زمان تشکیل پوسته و پخت، مقاومت آب و سازگاری با آبزیان تأیید نشد؛ برای آکواریوم، استفاده فقط پس از تأیید صریح برچسب سازنده انجام شود.",
-      "badge": "سیلیکون آکواریوم",
+      "badge": "",
       "images": [
         "https://raw.githubusercontent.com/Sepehr-Nikiyan/abzaremaan-catalogue-data/main/assets/uploads/733c6f61-ff46-44c4-8f7e-07c8bd1adcde.jpg"
       ],
@@ -504,7 +537,7 @@
       "en": "Masking Tape",
       "short": "نوار چسب کاغذی برای پوشاندن و محافظت موقت سطوح هنگام رنگ‌آمیزی.",
       "desc": "چسب کاغذی در عرض‌های 2، 2.5 و 5 سانتی‌متر در فهرست آمده است. برای ماسک‌کردن لبه‌ها و محدوده‌های رنگ‌آمیزی استفاده می‌شود؛ میزان چسبندگی، مقاومت حرارتی و قابلیت جداشدن بدون اثر به برند و سری تولید وابسته است.",
-      "badge": "چسب کاغذی",
+      "badge": "",
       "images": [
         "https://raw.githubusercontent.com/Sepehr-Nikiyan/abzaremaan-catalogue-data/main/assets/uploads/0517a729-e9a1-40d5-a74e-283f7652e8b5.jpg"
       ],
@@ -541,7 +574,7 @@
       "en": "Nitrotrack Clear Packing Tape",
       "short": "نوار چسب شفاف برای بسته‌بندی و اتصال عمومی.",
       "desc": "چسب کریستال نیتروترک در طول 500 یارد در فهرست تکرار شده است. عرض، ضخامت فیلم، نوع چسب و قدرت چسبندگی این سری از منبع سازنده تأیید نشد.",
-      "badge": "چسب کریستال",
+      "badge": "",
       "images": [
         "https://raw.githubusercontent.com/Sepehr-Nikiyan/abzaremaan-catalogue-data/main/assets/uploads/2a8a0b11-c357-46cb-987f-68b5c0e7f301.jpg"
       ],
@@ -577,7 +610,7 @@
       "en": "Nitrotrack Electrical Insulation Tape",
       "short": "نوار چسب برق برای عایق‌کاری و دسته‌بندی سیم‌ها.",
       "desc": "این محصول در رنگ مشکی و رنگ‌های متنوع ثبت شده است. ضخامت، ولتاژ نامی، مقاومت حرارتی و گواهی استاندارد نسخه نیتروترک در منبع سازنده تأیید نشد؛ برای عایق‌کاری الکتریکی، مشخصات روی رول باید ملاک قرار گیرد.",
-      "badge": "چسب برق",
+      "badge": "",
       "images": [
         "https://raw.githubusercontent.com/Sepehr-Nikiyan/abzaremaan-catalogue-data/main/assets/uploads/479a6e5d-bac8-4b9a-9462-79814cf80085.jpg"
       ],
@@ -614,7 +647,7 @@
       "en": "Atlas Clear Packing Tape",
       "short": "نوار چسب شفاف بسته‌بندی با عرض 5 سانتی‌متر.",
       "desc": "چسب کریستال اطلس با عرض 5 سانتی‌متر و طول 90 یارد در فهرست آمده است. ضخامت، نوع فیلم و قدرت چسبندگی از منبع سازنده تأیید نشد.",
-      "badge": "چسب کریستال",
+      "badge": "",
       "images": [
         "https://raw.githubusercontent.com/Sepehr-Nikiyan/abzaremaan-catalogue-data/main/assets/uploads/42ceaaf0-8893-40c3-854c-56f493865f99.jpg"
       ],
@@ -663,7 +696,7 @@
       "en": "Hel Steel Adhesive",
       "short": "چسب دوجزئی برای تعمیر و اتصال قطعات فلزی و برخی سطوح سخت.",
       "desc": "منبع فروش محصول، چسب فولاد هل را دوجزئی معرفی کرده و برای اتصال آهن، فلز، PVC، شیشه، سرامیک، چینی و سنگ ذکر می‌کند. گیرش اولیه 2 تا 10 دقیقه و گیرش نهایی 3 تا 24 ساعت گزارش شده؛ زمان واقعی به شرایط اجرا وابسته است.",
-      "badge": "چسب فولاد",
+      "badge": "",
       "images": [
         "https://raw.githubusercontent.com/Sepehr-Nikiyan/abzaremaan-catalogue-data/main/assets/uploads/0c77b15f-4f17-4e27-93d3-53e4e7c55ee3.jpg"
       ],
@@ -694,7 +727,7 @@
       "en": "Deni Paint Roller Refill",
       "short": "غلتک یدکی برای تعویض روکش غلطک رنگ.",
       "desc": "یدک غلطک رنگ دنی برای جایگزینی بخش غلطکی مصرف‌شده یا استفاده روی دسته غلطک سازگار عرضه می‌شود. طول، قطر، جنس الیاف و نوع رنگ مناسب از فهرست مشخص نیست؛ پیش از خرید باید ابعاد یدک با دسته تطبیق داده شود.",
-      "badge": "یدک غلطک",
+      "badge": "",
       "images": [
         "https://raw.githubusercontent.com/Sepehr-Nikiyan/abzaremaan-catalogue-data/main/assets/uploads/d67228af-5fb8-4221-8e39-7085786a2e1f.jpg"
       ],
@@ -740,7 +773,7 @@
       "en": "Wako Spray Paint",
       "short": "رنگ اسپری آماده مصرف در طیف رنگ‌های معمولی و متالیک.",
       "desc": "اسپری رنگ واکو در رنگ‌های متنوع و تعدادی رنگ متالیک عرضه می‌شود. صفحه محصول فروشنده به محافظت فلز در برابر زنگ‌زدگی و امکان استفاده روی سطوح در معرض UV اشاره دارد؛ زمان خشک‌شدن، پوشش‌دهی، حجم و نوع رزین در منبع بررسی‌شده مشخص نبود.",
-      "badge": "اسپری رنگ",
+      "badge": "",
       "images": [
         "https://raw.githubusercontent.com/Sepehr-Nikiyan/abzaremaan-catalogue-data/main/assets/uploads/52c18d9a-82d3-41af-a9a9-ae4eb3a3e83b.jpg"
       ],
@@ -781,7 +814,7 @@
       "en": "Caspian All-Purpose Silicone Sealant",
       "short": "درزگیر سیلیکونی همه‌کاره برای آب‌بندی و درزگیری سطوح ساختمانی.",
       "desc": "تولیدکننده برای سیلیکون همه‌کاره کاسپین، رنگ‌های مشکی، سفید و شفاف و مقاومت در برابر رطوبت و حرارت را اعلام می‌کند. محصول در بسته‌بندی‌های تیوبی، کارتریجی و سوسیسی عرضه می‌شود. این محصول را با مدل ویژه آکواریوم و ادعای ایمنی برای آبزیان یکسان فرض نکنید مگر روی بسته‌بندی صریحاً درج شده باشد.",
-      "badge": "سیلیکون کاسپین"
+      "badge": ""
     },
     {
       "createdAt": "2026-12-26T06:03:50.753Z",
@@ -792,8 +825,8 @@
         "need-62137b8142"
       ],
       "materials": [
-        "مصالح ساختمانی",
-        "فلز"
+        "فلز",
+        "مصالح ساختمانی"
       ],
       "features": [
         "خمیری",
@@ -804,7 +837,18 @@
         "درزگیری"
       ],
       "specs": {
-        "pack": "بسته‌بندی در فهرست اعلام نشده"
+        "pack": "بسته‌بندی در فهرست اعلام نشده",
+        "base": "",
+        "color": "",
+        "viscosity": "",
+        "setTime": "",
+        "fullCure": "",
+        "strength": "",
+        "gap": "",
+        "temp": "",
+        "water": "",
+        "flex": "",
+        "shelf": ""
       },
       "id": "p-5579467cd0a6",
       "cat": "cat-9243bb1f83",
@@ -812,7 +856,7 @@
       "en": "Nitrotrack Mastic Sealant",
       "short": "خمیر ماستیک برای پرکردن درز و شکاف و درزگیری.",
       "desc": "محصول در فهرست با عنوان ماستیک نیتروترک آمده است. پایه شیمیایی، نوع مصرف (خودرویی/ساختمانی)، رنگ، زمان خشک‌شدن و میزان انعطاف‌پذیری این مدل از منبع رسمی قابل اتکا تأیید نشد؛ کاربرد نهایی باید مطابق برچسب محصول انتخاب شود.",
-      "badge": "ماستیک",
+      "badge": "",
       "images": [
         "https://raw.githubusercontent.com/Sepehr-Nikiyan/abzaremaan-catalogue-data/main/assets/uploads/06864872-92eb-4701-b3ea-dfccd51046d1.jpg"
       ],
@@ -841,7 +885,7 @@
       "en": "Novi Fast Thinner",
       "short": "حلال فوری برای رقیق‌سازی رنگ‌های سازگار و شست‌وشوی ابزار رنگ.",
       "desc": "تینر فوری نوی در حجم لیتری و گالنی در فهرست ثبت شده است. ترکیب حلال‌ها، درجه فرّاریت و سازگاری با انواع رنگ از منبع تولیدکننده تأیید نشد؛ فقط همراه رنگی استفاده شود که سازنده آن مصرف تینر فوری را مجاز می‌داند.",
-      "badge": "تینر فوری",
+      "badge": "",
       "images": [
         "https://raw.githubusercontent.com/Sepehr-Nikiyan/abzaremaan-catalogue-data/main/assets/uploads/3c9703ec-31e1-46c4-9174-c12c0b1d3761.jpg"
       ],
@@ -876,7 +920,7 @@
       "en": "Mega Fix Tile Adhesive",
       "short": "چسب کاشی در بسته‌بندی 12 کیلوگرمی برای نصب کاشی.",
       "desc": "چسب کاشی مگا فیکس 12 کیلویی در فهرست شما آمده است. نوع محصول (پودری یا خمیری)، رده استاندارد، میزان آب اختلاط، زمان باز و زمان گیرش از منبع معتبر قابل انتساب به همین مدل پیدا نشد؛ پیش از اجرا، دستور روی کیسه ملاک قرار گیرد.",
-      "badge": "چسب کاشی",
+      "badge": "",
       "images": [
         "https://raw.githubusercontent.com/Sepehr-Nikiyan/abzaremaan-catalogue-data/main/assets/uploads/38329055-f006-4f3d-af1a-9e03327b7099.jpg"
       ],
@@ -905,7 +949,7 @@
       "en": "123 Adhesive Remover",
       "short": "پاک‌کننده برای کمک به زدودن باقیمانده چسب‌های 123 و سیانوآکریلات.",
       "desc": "این عنوان در فهرست چندین بار تکرار شده و برند یا حجم مشخصی ندارد. حلال‌های مخصوص چسب 123 ممکن است برای برخی سطوح حساس، رنگ‌ها و پلاستیک‌ها مناسب نباشند؛ آزمون روی بخش کوچک و مطالعه دستور محصول ضروری است.",
-      "badge": "حلال ۱۲۳",
+      "badge": "",
       "images": [
         "https://raw.githubusercontent.com/Sepehr-Nikiyan/abzaremaan-catalogue-data/main/assets/uploads/55dec2ea-0135-4f1d-aecf-f3fbb563576b.jpg"
       ],
@@ -953,7 +997,7 @@
       "en": "Lazio Polyurethane Foam",
       "short": "فوم پلی‌یورتان اسپری برای پرکردن درزها و فضای خالی نصب.",
       "desc": "اسپری فوم لازیو در حجم 600 میلی‌لیتر در فهرست ثبت شده است. محصول در گروه فوم‌های پلی‌یورتان ساختمانی قرار می‌گیرد؛ میزان انبساط، زمان پوسته‌بندی، زمان برش، بازده حجمی و مقاومت آتش/آب از منبع فنی همین مدل تأیید نشد.",
-      "badge": "فوم پلی‌یورتان",
+      "badge": "",
       "images": [
         "https://raw.githubusercontent.com/Sepehr-Nikiyan/abzaremaan-catalogue-data/main/assets/uploads/266c4e1c-aae3-46d6-a50a-d08caff40647.jpg"
       ],
@@ -991,7 +1035,7 @@
       "en": "Caspian High-Pressure PVC Adhesive",
       "short": "چسب حلالی برای اتصال لوله‌ها و اتصالات PVC سخت در خطوط تحت فشار.",
       "desc": "تولیدکننده، این محصول را بدون تولوئن و مناسب اتصال قطعات PVC سخت در سیستم‌های آب و فاضلاب و آبرسانی معرفی می‌کند. مقاومت در برابر آب سرد و گرم و فشار بالا و خاصیت پرکنندگی فضای خالی بین اتصالات از ویژگی‌های اعلام‌شده سازنده است.",
-      "badge": "چسب لوله",
+      "badge": "",
       "images": [
         "https://raw.githubusercontent.com/Sepehr-Nikiyan/abzaremaan-catalogue-data/main/assets/uploads/0ec0b752-88bd-4222-8e9c-6874d16a1260.jpg"
       ],
@@ -1030,7 +1074,7 @@
       "en": "Huger Industrial Hot Melt Glue",
       "short": "چسب حرارتی جامد برای استفاده با تفنگ چسب حرارتی.",
       "desc": "چسب حرارتی هوگر در فهرست با مدل صنعتی زرد و وزن یک کیلوگرم ثبت شده است. چسب‌های حرارتی با گرم‌شدن در تفنگ ذوب و پس از سردشدن سفت می‌شوند؛ دمای کار، زمان باز و نوع مواد سازگار این مدل زرد از دیتاشیت اختصاصی تأیید نشد.",
-      "badge": "چسب حرارتی",
+      "badge": "",
       "images": [
         "https://raw.githubusercontent.com/Sepehr-Nikiyan/abzaremaan-catalogue-data/main/assets/uploads/d07e1d4a-e329-4d7d-b40d-9011cf28f5a0.jpg"
       ],
@@ -1065,7 +1109,7 @@
       "en": "Dinokal Concrete Adhesive",
       "short": "افزودنی/چسب بتن برای بهبود اتصال ملات یا بتن در کاربردهای ساختمانی.",
       "desc": "چسب بتن دینوکل در حجم‌های 3، 8 و 10 لیتری در فهرست شما آمده است. پایه شیمیایی، نسبت مصرف، مقدار جامد، زمان خشک‌شدن و مقاومت نهایی محصول از دیتاشیت قابل اتکای همین برند تأیید نشد؛ مقدار مصرف باید از دستور بسته‌بندی گرفته شود.",
-      "badge": "چسب بتن",
+      "badge": "",
       "images": [
         "https://raw.githubusercontent.com/Sepehr-Nikiyan/abzaremaan-catalogue-data/main/assets/uploads/72b9bc2b-7e51-4900-b16e-0dfa14dd115a.jpg"
       ],
@@ -1112,7 +1156,7 @@
       "en": "Mika Stone Adhesive",
       "short": "چسب دوجزئی برای اتصال قطعات سنگی در ساختمان و نماکاری.",
       "desc": "منبع فروش محصول میکا آن را دوجزئی معرفی می‌کند که از چسب و سخت‌کننده تشکیل شده و برای چسباندن قطعات سنگی در ساختمان، نماکاری و مصارف صنعتی/خانگی به‌کار می‌رود. در منبع، وزن یک کیلوگرم و نسبت اختلاط حدود 100 گرم چسب به 2 تا 4 گرم هاردنر ذکر شده است.",
-      "badge": "چسب سنگ",
+      "badge": "",
       "images": [
         "https://raw.githubusercontent.com/Sepehr-Nikiyan/abzaremaan-catalogue-data/main/assets/uploads/7a27f89d-941d-4dc2-a188-125f5dac2daa.jpg"
       ],
@@ -1185,7 +1229,7 @@
       "en": "Dinokal Slab Powder Adhesive",
       "short": "چسب پودری مخصوص نصب اسلب و صفحات بزرگ در بسته‌بندی 25 کیلوگرمی.",
       "desc": "نام محصول و بسته‌بندی نشان می‌دهد چسب پودری دینوکل برای نصب اسلب عرضه می‌شود. رده چسبندگی، نوع اسلب و زیرکار مجاز، مقدار آب اختلاط، زمان باز و شرایط اجرا از دیتاشیت قابل اتکای همین مدل تأیید نشد.",
-      "badge": "چسب اسلب",
+      "badge": "",
       "images": [
         "https://raw.githubusercontent.com/Sepehr-Nikiyan/abzaremaan-catalogue-data/main/assets/uploads/6af7ce54-25d4-4189-8954-3c543bc55f5a.jpg"
       ],
@@ -1224,7 +1268,7 @@
       "en": "Ghaffari Polyurethane Sausage Sealant",
       "short": "درزگیر پلی‌یورتان سوسیسی برای پرکردن و آب‌بندی درزهای سازگار.",
       "desc": "این محصول در فهرست به‌صورت پلی‌یورتان سوسیسی غفاری و رنگ سفید ثبت شده است. حجم بسته، زمان پوسته‌بندی، سرعت پخت، قابلیت حرکت درز و مقاومت دمایی/شیمیایی از دیتاشیت اختصاصی این مدل تأیید نشد.",
-      "badge": "درزگیر پلی‌یورتان",
+      "badge": "",
       "images": [
         "https://raw.githubusercontent.com/Sepehr-Nikiyan/abzaremaan-catalogue-data/main/assets/uploads/f1439c9d-9542-4dfc-aeeb-47a195636ef4.jpg"
       ],
@@ -1264,7 +1308,7 @@
       "en": "Caspian Polyurethane Sausage Sealant",
       "short": "درزگیر پلی‌یورتان سوسیسی مشکی در بسته‌بندی 600 میلی‌لیتری.",
       "desc": "فهرست شما این محصول را پلی‌یورتان سوسیسی کاسپین، رنگ مشکی و حجم 600 میلی‌لیتر معرفی می‌کند. صفحه عمومی تولیدکننده برای سیلیکون سوسیسی کاسپین وجود دارد، اما مشخصات آن به این محصول پلی‌یورتانی تعمیم داده نشده است؛ زمان پخت و مقاومت‌ها باید از دیتاشیت همین مدل اخذ شود.",
-      "badge": "درزگیر پلی‌یورتان",
+      "badge": "",
       "images": [
         "https://raw.githubusercontent.com/Sepehr-Nikiyan/abzaremaan-catalogue-data/main/assets/uploads/64fc9168-3c99-472f-9cd5-8eb72fa030d2.jpg"
       ],
@@ -1302,7 +1346,7 @@
       "en": "Navid 123 Adhesive",
       "short": "چسب فوری 123 شامل جزء چسب مایع و اسپری فعال‌کننده.",
       "desc": "صفحه فروش محصول نوید، مدل اکتیواتور 400 میلی‌لیتری را با چسب مایع و اسپری فعال‌کننده معرفی می‌کند و کاربرد عمومی روی لاستیک، شیشه، چرم، پلاستیک و چوب را ذکر می‌کند. حجم جزء چسب مایع و زمان دقیق گیرش در صفحه بررسی‌شده روشن نیست.",
-      "badge": "چسب ۱۲۳",
+      "badge": "",
       "images": [
         "https://raw.githubusercontent.com/Sepehr-Nikiyan/abzaremaan-catalogue-data/main/assets/uploads/780b0ffb-3827-4157-8898-8cf81dba11ec.jpg"
       ],
@@ -1351,7 +1395,7 @@
       "en": "Raga Polyester Stone Adhesive",
       "short": "چسب سنگ دوجزئی برای اتصال قطعات سنگی و کاربردهای سنگ‌کاری.",
       "desc": "منبع تخصصی راگا، چسب سنگ را دوجزئی بر پایه پلی‌استر و همراه هاردنر بنزوئیل معرفی می‌کند. در بسته‌بندی 10 کیلوگرمی نیز عرضه می‌شود؛ زمان گیرش به میزان هاردنر و دمای محیط وابسته است. کاربردهای اعلام‌شده شامل سنگ به سنگ، فلز به سنگ و سنگ به سیمان است.",
-      "badge": "چسب سنگ",
+      "badge": "",
       "images": [
         "https://raw.githubusercontent.com/Sepehr-Nikiyan/abzaremaan-catalogue-data/main/assets/uploads/0512fbb3-5f6c-40c5-9c7a-bce11fbe1ba3.jpg"
       ],
@@ -1390,7 +1434,7 @@
       "en": "Mashhad 801 Wood Glue",
       "short": "چسب چوب پایه آب برای اتصال انواع چوب و فرآورده‌های چوبی.",
       "desc": "تولیدکننده سامد، چسب 801 را بر پایه امولسیون پلی‌وینیل‌استات (PVAc) معرفی می‌کند. محصول سفید است و پس از خشک‌شدن شفاف می‌شود؛ مقاومت رطوبتی متوسط، ویسکوزیته حداقل 12,000 سانتی‌پوآز و دمای کاربرد بالاتر از 7 درجه سانتی‌گراد اعلام شده است.",
-      "badge": "چسب چوب",
+      "badge": "",
       "images": [
         "https://raw.githubusercontent.com/Sepehr-Nikiyan/abzaremaan-catalogue-data/main/assets/uploads/5853ef8b-4bea-4ad9-97b9-92ccbc1fea1f.jpg"
       ],
@@ -1464,7 +1508,7 @@
       "en": "Caspian Allplast Adhesive",
       "short": "چسب همه‌کاره شفاف برای اتصال برخی مواد عمومی و انعطاف‌پذیر.",
       "desc": "تولیدکننده، چسب همه‌کاره کاسپین را کاملاً شفاف و با سرعت خشک‌شدن بالا معرفی می‌کند. کاربردهای اعلام‌شده شامل کاغذ، مقوا، لاستیک، چرم، چوب‌پنبه و پارچه است؛ مقاومت اتصال در برابر رطوبت، دمای پایین و حرارت نیز ذکر شده است.",
-      "badge": "چسب همه‌کاره",
+      "badge": "",
       "images": [
         "https://raw.githubusercontent.com/Sepehr-Nikiyan/abzaremaan-catalogue-data/main/assets/uploads/a6af409e-babe-4a36-b0ea-9d7883ed97e9.jpg"
       ],
@@ -1503,7 +1547,7 @@
       "en": "Mashhad 808 Wood Glue",
       "short": "چسب چوب پایه آب با غلظت بالاتر برای اتصال فرآورده‌های چوبی.",
       "desc": "تولیدکننده سامد، چسب 808 را بر پایه امولسیون پلی‌وینیل‌استات معرفی می‌کند. محصول سفید است و پس از خشک‌شدن شفاف می‌شود؛ ویسکوزیته حداقل 50,000 سانتی‌پوآز و مقاومت رطوبتی متوسط اعلام شده است.",
-      "badge": "چسب چوب",
+      "badge": "",
       "images": [
         "https://raw.githubusercontent.com/Sepehr-Nikiyan/abzaremaan-catalogue-data/main/assets/uploads/f1d13381-2db7-475e-b2a2-79de385f0872.jpg"
       ],
@@ -1540,7 +1584,7 @@
       "en": "Caspian Metalplast Contact Adhesive",
       "short": "چسب صنعتی بر پایه کلروپرن برای اتصال سطوح انعطاف‌پذیر و قطعات مختلف.",
       "desc": "تولیدکننده کاسپین، چسب صنعتی آهن را بر پایه کلروپرن (CR) معرفی می‌کند. برای موکت، کف‌پوش، کفش، چرم، لاستیک، فرمیکا، پارچه، چوب‌پنبه، تخته سه‌لایی و نمد کاربرد دارد و برای اتصال سطوح انعطاف‌پذیر به فلز نیز معرفی شده است.",
-      "badge": "چسب آهن",
+      "badge": "",
       "images": [
         "https://raw.githubusercontent.com/Sepehr-Nikiyan/abzaremaan-catalogue-data/main/assets/uploads/06afc599-ab40-4e7a-ac3a-5ac109fbf853.jpg"
       ],
@@ -1579,7 +1623,7 @@
       "en": "Caspian Mazda Pro High-Temperature Silicone Gasket Maker",
       "short": "واشرساز سیلیکونی حرارتی برای آب‌بندی اتصالات و قطعات خودرو.",
       "desc": "تولیدکننده برای واشرساز سیلیکونی حرارتی خنثی مزدا پرو، مقاومت دمایی تا 380 درجه سانتی‌گراد، فرمول خنثی و بی‌بو، عدم خورندگی و خاصیت کشسانی دائمی را اعلام می‌کند. کاربردها شامل کارتل، سرسیلندر، درب سوپاپ، پمپ آب، فیلتر روغن و اتصالات حرارتی است.",
-      "badge": "واشرساز مزدا",
+      "badge": "",
       "images": [
         "https://raw.githubusercontent.com/Sepehr-Nikiyan/abzaremaan-catalogue-data/main/assets/uploads/a676be20-0116-4b6c-9e23-2d026195781b.jpg"
       ],
@@ -1615,7 +1659,7 @@
       "en": "Caspian Mastic Sealant",
       "short": "خمیر درزگیر در کارتریج برای پرکردن و آب‌بندی درزها.",
       "desc": "این محصول در فهرست شما با عنوان ماستیک/خمیر درزگیر کاسپین و وزن 520 گرم ثبت شده است. پایه شیمیایی، نوع زیرکار، زمان پخت و میزان حرکت‌پذیری درز برای همین مدل از منبع رسمی قابل اتکا تأیید نشد.",
-      "badge": "ماستیک کاسپین"
+      "badge": ""
     },
     {
       "createdAt": "2026-12-26T06:03:50.760Z",
@@ -1651,7 +1695,7 @@
       "en": "Caspian Automotive Trim Adhesive",
       "short": "چسب سیلیکونی اصلاح‌شده برای چسباندن زه و قطعات تزئینی خودرو.",
       "desc": "کاتالوگ کاسپین، چسب خودرو را با فرمول اصلاح‌شده اکسیمی معرفی می‌کند. مقاومت در برابر آب، اشعه UV، ازن و مواد شیمیایی، عدم جمع‌شدگی پس از پخت و عدم خورندگی از ویژگی‌های اعلام‌شده است؛ کاربردها شامل زه خودرو، آینه، چراغ، قطعات تزئینی، سطوح پلیمری، شیشه و فولاد است.",
-      "badge": "چسب زه خودرو",
+      "badge": "",
       "images": [
         "https://raw.githubusercontent.com/Sepehr-Nikiyan/abzaremaan-catalogue-data/main/assets/uploads/99cbf52a-3539-4899-b6aa-639156a280f7.jpg"
       ],
@@ -1688,7 +1732,7 @@
       "en": "Matisa Duct / Canvas Tape",
       "short": "نوار چسب پارچه‌ای برزنتی برای مهار و تعمیرات عمومی.",
       "desc": "چسب برزنتی ماتیسا با طول 25 یارد در فهرست آمده است. جنس لایه پشتی، نوع چسب، ضخامت و میزان مقاومت کششی این مدل از دیتاشیت تأیید نشد.",
-      "badge": "چسب برزنتی",
+      "badge": "",
       "images": [
         "https://raw.githubusercontent.com/Sepehr-Nikiyan/abzaremaan-catalogue-data/main/assets/uploads/0c95f324-ab41-4468-913e-d723df48034e.jpg"
       ],
@@ -1724,7 +1768,7 @@
       "en": "Felt Fabric Adhesive Tape",
       "short": "نوار پارچه‌ای نمدی چسب‌دار با طول 15 متر.",
       "desc": "این محصول در فهرست با عنوان چسب پارچه‌ای نمدی درجه یک و طول 15 متر آمده است. عرض، ضخامت، نوع چسب و کاربرد تخصصی آن مشخص نشده؛ بنابراین برای مصرف‌هایی مانند عایق‌کاری صوتی یا محافظت کابل، بدون تأیید سازنده ادعای قطعی درج نشده است.",
-      "badge": "چسب نمدی",
+      "badge": "",
       "images": [
         "https://raw.githubusercontent.com/Sepehr-Nikiyan/abzaremaan-catalogue-data/main/assets/uploads/bbea7c9e-de89-43de-9b06-59e3b35280e7.jpg"
       ],
@@ -1757,7 +1801,7 @@
       "en": "Turkplaster Concrete Bonding Additive",
       "short": "افزودنی چسبنده برای تقویت اتصال ملات و بتن در کاربردهای ساختمانی.",
       "desc": "محصول ترک‌پلاستر در فهرست با عنوان تقویت ملات و بسته‌بندی‌های 1، 4 و 8 لیتری آمده است. نوع رزین، نسبت اختلاط، میزان مصرف و مقاومت‌های نهایی از دیتاشیت همین مدل تأیید نشد؛ اجرای آن باید مطابق دستور سازنده انجام شود.",
-      "badge": "چسب بتن",
+      "badge": "",
       "images": [
         "https://raw.githubusercontent.com/Sepehr-Nikiyan/abzaremaan-catalogue-data/main/assets/uploads/9500beba-aa43-4822-b1bd-1b23f732bbe9.jpg"
       ],
@@ -1792,7 +1836,7 @@
       "en": "Turkplaster Powder Floor Tile Adhesive",
       "short": "چسب پودری برای نصب کاشی کف در بسته‌بندی 20 کیلوگرمی.",
       "desc": "محصول ترک‌پلاستر در فهرست با عنوان چسب پودری کاشی کف 20 کیلوگرمی ثبت شده است. نوع سیمان/پلیمر، رده استاندارد، میزان آب اختلاط، زمان باز و زمان گیرش از منبع فنی همین مدل تأیید نشد.",
-      "badge": "چسب کاشی",
+      "badge": "",
       "images": [
         "https://raw.githubusercontent.com/Sepehr-Nikiyan/abzaremaan-catalogue-data/main/assets/uploads/5497d02e-2352-4035-b4a0-60e2759c44b3.jpg"
       ],
@@ -1827,7 +1871,7 @@
       "en": "Turkplaster Porcelain Tile Adhesive 3000",
       "short": "چسب مخصوص نصب پرسلان در کف و بدنه.",
       "desc": "این محصول با عنوان مدل 3000 ترک‌پلاستر برای پرسلان کف و بدنه ثبت شده است. رده چسبندگی، ضخامت مجاز اجرا، زمان باز، لغزش، مقدار مصرف و بسته‌بندی از دیتاشیت قابل انتساب به همین مدل تأیید نشد.",
-      "badge": "چسب پرسلان",
+      "badge": "",
       "images": [
         "https://raw.githubusercontent.com/Sepehr-Nikiyan/abzaremaan-catalogue-data/main/assets/uploads/fe2e4e4e-a27d-45a2-b280-8e26c77ca725.jpg"
       ],
@@ -1861,7 +1905,7 @@
       "en": "Concrete Adhesive (Unspecified)",
       "short": "چسب یا افزودنی بتن با برند و مدل نامشخص.",
       "desc": "در فهرست منبع، عبارت «چسب بتن» چندین بار بدون برند، نوع یا بسته‌بندی آمده است. این ردیف به‌عنوان قلم مستقل و نیازمند تکمیل اطلاعات ثبت شده؛ قبل از ورود به فروشگاه یا سفارش، برند و نوع محصول باید مشخص شود.",
-      "badge": "چسب بتن",
+      "badge": "",
       "images": [
         "https://raw.githubusercontent.com/Sepehr-Nikiyan/abzaremaan-catalogue-data/main/assets/uploads/ab655419-ebcd-47ff-ace3-c85fe1ebd0b4.jpg"
       ],
@@ -1894,7 +1938,7 @@
       "en": "Fiber-Reinforced Concrete Adhesive (Unspecified)",
       "short": "محصول بتن/ملات با عنوان الیاف‌دار؛ برند و فرمول مشخص نشده است.",
       "desc": "در پیام موجودی، عبارت «چسب بتن ویژه الیاف‌دار» آمده اما برند، نوع الیاف، حجم و نسبت مصرف مشخص نشده است. اطلاعات فنی یا عملکردی فراتر از همین عنوان تا زمان دریافت برچسب یا دیتاشیت درج نشده است.",
-      "badge": "چسب بتن الیاف‌دار",
+      "badge": "",
       "images": [
         "https://raw.githubusercontent.com/Sepehr-Nikiyan/abzaremaan-catalogue-data/main/assets/uploads/0e193b57-6d4b-4091-9d76-d4a47f174fd3.jpg"
       ],
@@ -1929,7 +1973,7 @@
       "en": "Tutas Cable Ties",
       "short": "بست کمربندی برای جمع‌کردن و مهار سیم‌ها و کابل‌ها.",
       "desc": "بست کمربندی توتاس در سایزهای مختلف در فهرست ثبت شده است. طول، عرض، جنس دقیق، مقاومت کششی و محدوده دمایی هر سایز مشخص نشده؛ انتخاب سایز باید بر اساس قطر دسته کابل و شرایط نصب انجام شود.",
-      "badge": "بست کمربندی",
+      "badge": "",
       "images": [
         "https://raw.githubusercontent.com/Sepehr-Nikiyan/abzaremaan-catalogue-data/main/assets/uploads/5227eb84-a8cb-413f-9953-83a4de7bb585.jpg"
       ],
@@ -1961,7 +2005,7 @@
       "en": "Premium Bubble Wrap",
       "short": "رول ضربه‌گیر حباب‌دار برای محافظت از کالا هنگام بسته‌بندی و حمل.",
       "desc": "نایلون حباب‌دار درجه یک برای پوشش و ضربه‌گیری کالا در بسته‌بندی استفاده می‌شود. عرض رول، قطر حباب، ضخامت فیلم و متراژ در فهرست اعلام نشده است.",
-      "badge": "نایلون حباب‌دار",
+      "badge": "",
       "images": [
         "https://raw.githubusercontent.com/Sepehr-Nikiyan/abzaremaan-catalogue-data/main/assets/uploads/ed26b270-2abe-4747-9429-82d9b78aabba.jpg"
       ],
@@ -1972,8 +2016,8 @@
       "color": "#f48120",
       "featured": false,
       "tags": [
-        "need-ca50a273ed",
-        "need-b68fec1f1b"
+        "need-b68fec1f1b",
+        "need-ca50a273ed"
       ],
       "materials": [
         "فلز"
@@ -1990,7 +2034,15 @@
         "color": "مایع روغنی در قالب اسپری",
         "water": "دفع رطوبت و ایجاد لایه محافظ طبق سازنده",
         "pack": "قوطی اسپری 400 میلی‌لیتر",
-        "shelf": "12 ماه پس از تاریخ تولید (طبق سازنده)"
+        "shelf": "12 ماه پس از تاریخ تولید (طبق سازنده)",
+        "base": "",
+        "viscosity": "",
+        "setTime": "",
+        "fullCure": "",
+        "strength": "",
+        "gap": "",
+        "temp": "",
+        "flex": ""
       },
       "id": "p-1287776198be",
       "cat": "cat-85c2093f48",
@@ -1998,7 +2050,7 @@
       "en": "Arazim A-108 Lubricant Spray WD-40",
       "short": "اسپری چندمنظوره برای روان‌کاری، تمیزکاری، دفع رطوبت و محافظت فلز.",
       "desc": "سازنده آراز کیمیا، مدل A-108 را در حجم 400 میلی‌لیتر معرفی می‌کند. طبق صفحه سازنده، برای روان‌کاری، تمیزکردن، محافظت و جلوگیری از زنگ‌زدگی به‌کار می‌رود؛ فاقد سیلیکون، رزین و اسید اعلام شده و تاریخ انقضا 12 ماه پس از تولید درج شده است.",
-      "badge": "اسپری روان‌کننده",
+      "badge": "",
       "images": [
         "https://raw.githubusercontent.com/Sepehr-Nikiyan/abzaremaan-catalogue-data/main/assets/uploads/01013679-fab8-4102-a2b9-e8dbac1c1299.jpg"
       ],
@@ -2032,7 +2084,7 @@
       "en": "3M Cinnamon-Scented WD-40 Spray",
       "short": "اسپری روان‌کننده با رایحه دارچین، طبق عنوان موجودی.",
       "desc": "این محصول در فهرست با عنوان WD-40 تری‌ام و اسانس دارچین آمده است. هویت برند/سازنده، حجم، ترکیب و مشخصات عملکردی آن در منابع عمومی قابل اتکا تأیید نشد؛ نام و رایحه مطابق همان فهرست حفظ شده است.",
-      "badge": "اسپری روان‌کننده",
+      "badge": "",
       "images": [
         "https://raw.githubusercontent.com/Sepehr-Nikiyan/abzaremaan-catalogue-data/main/assets/uploads/47e68024-e328-4785-ad97-a24247e3a9f6.jpg"
       ],
@@ -2071,7 +2123,7 @@
       "en": "Razi All-Purpose Adhesive",
       "short": "چسب شفاف چندمنظوره برای اتصال مجموعه‌ای از مواد عمومی.",
       "desc": "برای مدل 50 میلی‌لیتری رازی، منبع فروش تخصصی پایه پلی‌وینیل‌کلراید، رنگ شفاف، ویسکوزیته 3500±1000 سانتی‌پوآز و 18±2 درصد مواد جامد را ثبت کرده است. سطوح کاربردی ذکرشده شامل شیشه، سرامیک، چوب، چرم، کاغذ، پارچه، لاستیک، فوم و اسفنج است؛ مشخصات 100 میلی‌لیتری باید با همان سری محصول تطبیق داده شود.",
-      "badge": "چسب همه‌کاره",
+      "badge": "",
       "images": [
         "https://raw.githubusercontent.com/Sepehr-Nikiyan/abzaremaan-catalogue-data/main/assets/uploads/7a292add-bb35-4632-8b09-cd7208da3987.jpg"
       ],
@@ -2103,7 +2155,7 @@
       "en": "Ghaffari All-Purpose Adhesive",
       "short": "چسب همه‌کاره در تیوب 100 میلی‌لیتری برای مصارف عمومی.",
       "desc": "در فهرست موجودی، چسب همه‌کاره غفاری 100 میلی‌لیتری ثبت شده است. پایه شیمیایی، رنگ، نوع سطوح مناسب و زمان گیرش این مدل از منبع معتبر قابل انتساب تأیید نشد؛ استفاده باید مطابق برچسب بسته‌بندی باشد.",
-      "badge": "چسب همه‌کاره",
+      "badge": "",
       "images": [
         "https://raw.githubusercontent.com/Sepehr-Nikiyan/abzaremaan-catalogue-data/main/assets/uploads/e4f540c2-e0c9-412e-ba12-476175dcda27.jpg"
       ],
@@ -2139,7 +2191,7 @@
       "en": "Ferno Fix 123 Adhesive",
       "short": "چسب فوری 123 در بسته‌بندی ثبت‌شده 400 میلی‌لیتری.",
       "desc": "چسب 123 فرنو فیکس در فهرست شما با حجم 400 میلی‌لیتر آمده است. جزء چسب مایع، نوع فعال‌کننده، حجم دقیق هر جزء، زمان گیرش و سطوح مناسب از منبع رسمی قابل اتکا تأیید نشد.",
-      "badge": "چسب ۱۲۳",
+      "badge": "",
       "images": [
         "https://raw.githubusercontent.com/Sepehr-Nikiyan/abzaremaan-catalogue-data/main/assets/uploads/0c40cace-dad3-4993-abea-010bc0f96a99.jpg"
       ],
@@ -2250,179 +2302,19 @@
   ],
   "badges": [
     {
-      "id": "badge-3414a5d94e",
-      "label": "نصب آینه",
+      "id": "badge-e77e0a1b7f",
+      "label": "جدید",
       "color": "#f48120"
     },
     {
-      "id": "badge-94eefa8db5",
-      "label": "روان‌کننده",
+      "id": "badge-da6f1e8a29",
+      "label": "پر فروش",
       "color": "#f48120"
     },
     {
-      "id": "badge-57695b9ca6",
-      "label": "چسب ۱۲۳",
-      "color": "#f48120"
-    },
-    {
-      "id": "badge-9b8fc74305",
-      "label": "سیلیکون آکواریوم",
-      "color": "#f48120"
-    },
-    {
-      "id": "badge-c5b6ffaad6",
-      "label": "چسب کاغذی",
-      "color": "#f48120"
-    },
-    {
-      "id": "badge-c910b776b0",
-      "label": "چسب کریستال",
-      "color": "#f48120"
-    },
-    {
-      "id": "badge-19903bd458",
-      "label": "چسب برق",
-      "color": "#f48120"
-    },
-    {
-      "id": "badge-35fbd57389",
-      "label": "چسب فولاد",
-      "color": "#f48120"
-    },
-    {
-      "id": "badge-8556cb011d",
-      "label": "یدک غلطک",
-      "color": "#f48120"
-    },
-    {
-      "id": "badge-5215521ba3",
-      "label": "اسپری رنگ",
-      "color": "#f48120"
-    },
-    {
-      "id": "badge-0cb27d547c",
-      "label": "سیلیکون کاسپین",
-      "color": "#f48120"
-    },
-    {
-      "id": "badge-82d5409022",
-      "label": "ماستیک",
-      "color": "#f48120"
-    },
-    {
-      "id": "badge-aeaa6748be",
-      "label": "تینر فوری",
-      "color": "#f48120"
-    },
-    {
-      "id": "badge-2ee1f23283",
-      "label": "چسب کاشی",
-      "color": "#f48120"
-    },
-    {
-      "id": "badge-23fc969872",
-      "label": "حلال ۱۲۳",
-      "color": "#f48120"
-    },
-    {
-      "id": "badge-cb2c84946d",
-      "label": "فوم پلی‌یورتان",
-      "color": "#f48120"
-    },
-    {
-      "id": "badge-183cd70759",
-      "label": "چسب لوله",
-      "color": "#f48120"
-    },
-    {
-      "id": "badge-20a0b550f3",
-      "label": "چسب حرارتی",
-      "color": "#f48120"
-    },
-    {
-      "id": "badge-3b91352f10",
-      "label": "چسب بتن",
-      "color": "#f48120"
-    },
-    {
-      "id": "badge-dfb4e1211a",
-      "label": "چسب سنگ",
-      "color": "#f48120"
-    },
-    {
-      "id": "badge-5ba4ca8255",
-      "label": "چسب اسلب",
-      "color": "#f48120"
-    },
-    {
-      "id": "badge-3be20ca976",
-      "label": "درزگیر پلی‌یورتان",
-      "color": "#f48120"
-    },
-    {
-      "id": "badge-84fd4444e2",
-      "label": "چسب چوب",
-      "color": "#f48120"
-    },
-    {
-      "id": "badge-521a266715",
-      "label": "چسب همه‌کاره",
-      "color": "#f48120"
-    },
-    {
-      "id": "badge-b672fdf470",
-      "label": "چسب آهن",
-      "color": "#f48120"
-    },
-    {
-      "id": "badge-c67d32387a",
-      "label": "واشرساز مزدا",
-      "color": "#f48120"
-    },
-    {
-      "id": "badge-7506ed9d57",
-      "label": "ماستیک کاسپین",
-      "color": "#f48120"
-    },
-    {
-      "id": "badge-aedb88bd13",
-      "label": "چسب زه خودرو",
-      "color": "#f48120"
-    },
-    {
-      "id": "badge-4d9e083cc7",
-      "label": "چسب برزنتی",
-      "color": "#f48120"
-    },
-    {
-      "id": "badge-40191cfd11",
-      "label": "چسب نمدی",
-      "color": "#f48120"
-    },
-    {
-      "id": "badge-bfc738ae90",
-      "label": "چسب پرسلان",
-      "color": "#f48120"
-    },
-    {
-      "id": "badge-4dbf25df66",
-      "label": "چسب بتن الیاف‌دار",
-      "color": "#f48120"
-    },
-    {
-      "id": "badge-a6dec31e59",
-      "label": "بست کمربندی",
-      "color": "#f48120"
-    },
-    {
-      "id": "badge-61877f71d2",
-      "label": "نایلون حباب‌دار",
-      "color": "#f48120"
-    },
-    {
-      "id": "badge-f74355f913",
-      "label": "اسپری روان‌کننده",
-      "color": "#f48120"
+      "id": "badge-3b05600453",
+      "label": "تخفیف ویژه",
+      "color": "#ff0000"
     }
   ],
   "homeSliders": [
