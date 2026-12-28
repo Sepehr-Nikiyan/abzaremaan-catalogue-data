@@ -3,7 +3,7 @@
     "name": "ابزارمان",
     "slogan": "یک عمر تجربه!",
     "edition": "کاتالوگ محصولات ۱۴۰۵",
-    "about": "ما در زمینه تامین و عرضه تخصصی انواع چسب‌های صنعتی و ساختمانی فعالیت می‌کنیم. هدف ما کمک به شما برای انتخاب چسب درست، برای کار درست است.",
+    "about": "ابزارِ مان با اتکا به سال ها تجربه در حوزه ابزار، یراق و تجهیزات ساختمانی، امروز یکی از مجموعه های معتبر در ارائه راهکارهای حرفه ای به صنعتگران و مصرف کنندگان است. با رویکردی نوآورانه، تلاش می کنیم محصولات به روز، باکیفیت و منتخب از برندهای معتبر را در کنار خدماتی مطمئن در اختیار شما قرار دهیم. هدف ما ایجاد یک تجربه خريد تخصصی، آسان و قابل اعتماد است؛ تجربه ای که استانداردهای جدیدی در بازار ابزار و تجهیزات ساختمانی تعريف می کند.",
     "phone": "011-33366220",
     "phoneLink": "+989111575232",
     "whatsapp": "989111575232",
@@ -21,12 +21,12 @@
         "l": "مشتری سازمانی"
       }
     ],
-    "bale": "YOUR_BALE_ID",
-    "rubika": "YOUR_RUBIKA_ID",
+    "bale": "@abzaremaan_shop",
+    "rubika": "@abzaremaan",
     "coverImage": "https://raw.githubusercontent.com/Sepehr-Nikiyan/abzaremaan-catalogue-data/main/assets/uploads/a7dfcabe-be15-475e-b582-342ee2a3f247.jpg",
     "aboutImage": "",
     "location": "",
-    "locationUrl": "",
+    "locationUrl": "<iframe src=\"https://balad.ir/embed?p=2AeZzjAWbYzX3r\" title=\"مشاهده «فروشگاه تخصصی چسب و ابزار ابزارمان» روی نقشه بلد\" width=\"600\" height=\"450\" frameborder=\"0\" style=\"border:0;\" allowfullscreen=\"\" aria-hidden=\"false\" tabindex=\"0\"></iframe>",
     "instagram": "",
     "telegram": ""
   },
@@ -317,7 +317,20 @@
       "uses": [
         "بسته‌بندی چسب"
       ],
-      "specs": {},
+      "specs": {
+        "base": "",
+        "color": "",
+        "viscosity": "",
+        "setTime": "",
+        "fullCure": "",
+        "strength": "",
+        "gap": "",
+        "temp": "",
+        "water": "",
+        "flex": "",
+        "pack": "",
+        "shelf": ""
+      },
       "id": "p-848c5c0d9700",
       "cat": "cat-af4b1b5031",
       "name": "مایع خالی اطلس ۴۰۰",
